@@ -178,7 +178,7 @@ Previously, these contracts were part of `v2-periphery`. You can find audit repo
 | Iaroslav Mazur | Solo  | [`5997ac0`][5997ac0], [`005df5f`][005df5f] | [2023-06-13](./lockup/v1.0/20230613_iaro_core.pdf), [2023-07-09](./lockup/v1.0/20230709_iaro_periphery.pdf) |
 | Cantina        | Firm  | [`8bd57eb`][8bd57eb]                       | [2023-06-08](./lockup/v1.0/20230608_cantina.pdf)                                                            |
 | Rahul Saxena   | Solo  | [`8bd57eb`][8bd57eb]                       | [2023-04-24](./lockup/v1.0/20230424_rahul.pdf)                                                              |
-| Iaroslav Mazur | Solo  | [`8bd57eb`][8bd57eb]                       | [2023-04-04](./lockup/v1.0/20230404_iaro.pdf)                                                               |
+| Iaroslav Mazur | Solo  | [`8bd57eb`][8bd57eb]                       | [2023-04-04](./lockup/v1.0/20230404_iaro_core.pdf)                                                          |
 | HYDN           | Firm  | [`8bd57eb`][8bd57eb]                       | [2023-04-03](./lockup/v1.0/20230403_hydn.pdf)                                                               |
 | Hake           | Solo  | [`8bd57eb`][8bd57eb]                       | [2023-03-31](./lockup/v1.0/20230331_hake.pdf)                                                               |
 
